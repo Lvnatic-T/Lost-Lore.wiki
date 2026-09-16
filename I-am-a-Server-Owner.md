@@ -3,29 +3,33 @@
 ## Use my addons/mods on your server
 You can use my addons and mods on **private or public Minecraft Java Edition servers** by asking for permission. Your server can be free, whitelisted, public, or commercial - as long as you provide proper credit.
 
-Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
+> [!IMPORTANT]
+> Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
 
 ## Add my addons/mods to your servers modpack
-
-If your Server has a modpack this mod is included it,I suggest you check out the ["I am a Modpack Creator"](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Modpack-Creator) FAQ section. Same rules apply to server modpacks.
+If your Server has a modpack this mod is included it, I suggest you check out the ["I am a Modpack Creator"](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Modpack-Creator) FAQ section. Same rules apply to server modpacks.
 
 ---
 
 ## Monetize your server
 You are allowed to use my addons/mods on a **commercial or monetized server**. Your server can make money through things such as any forms of In-game/store purchases (ranks, cosmetics, crates, donations), paid server access etc.
 
-You do **not** need to share any of that revenue with me simply because your server uses one of my addons/mods. The important distinction is that you are monetizing **your server**, not selling my addon/mod itself.
+You do **not** need to share any of that revenue with me simply because your server uses one of my addons/mods. 
+
+> [!IMPORTANT]
+> The important distinction is that you are monetizing **your server**, not selling my addon/mod or its contents itself.
 
 ---
 
 ## Create content featuring the addon/mod
 You are free to make screenshots, videos, trailers, social media posts, showcases or other promotional content featuring my addons/mods. This content can also be monetized.
 
-Credit is not required for those, but it is always appreciated.
+> [!NOTE]
+> Credit is not required for those, but it is always appreciated.
 
 ---
 
-## Edit my addons/mods for your modpack
+## Edit my addons/mods for your server
 You can modify my addons/mods as needed for your server.
 
 This could be things such as fixing compatibility issues, balancing (changing/removing recipes, editing stats, removing individual Pokémon) or just for removing features you don't want on your server.
