@@ -1,5 +1,5 @@
 ## Welcome to the frequently asked questions section for all my addons/mods!
-If you prefer to read the original License you can find it [here](https://github.com/Lvnatic-T/Lost-Lore?tab=License-1-ov-file) If you came here directly I suggest you read through the relevant FAQ section for a TLDR in easier language!
+If you prefer to read the original License you can find it [here](https://github.com/Lvnatic-T/Lost-Lore/blob/main/LICENSE.md) If you came here directly I suggest you read through the relevant FAQ section for a TLDR in easier language!
 
 > [!IMPORTANT]
 > This FAQ features simplified explanations of the license. If anything in the FAQ conflicts with the actual license, the license takes precedence.
