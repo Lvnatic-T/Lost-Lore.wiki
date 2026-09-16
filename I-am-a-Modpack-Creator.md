@@ -28,7 +28,7 @@ You may not take your modified version of my addon/mod and upload it as its own 
 ---
 
 ### Reupload the original addon/mod yourself
-Including an addon/mod in your modpack does not give you permission to reupload it as a separate download, mirror, or replacement for its official download.
+Including my addon/mod in your modpack does not give you permission to reupload it as a separate download, mirror, or replacement for its official download.
 
 ---
 
