@@ -32,3 +32,10 @@ Including my addon/mod in your modpack does not give you permission to reupload 
 
 ## Extract and reuse assets
 You may not take models, textures, animations, artwork, sounds, or other assets from my addons/mods and reuse them independently in your modpack or another project without permission.
+
+---
+
+### Use or port it to Minecraft Bedrock Edition
+You may not use, port, convert, recreate, or otherwise use my addons/mods or their assets for **Minecraft Bedrock Edition**.
+
+This includes Bedrock servers, addons, resource packs, behavior packs, and similar Bedrock projects. **Anything** related to Bedrock is basically taboo.
