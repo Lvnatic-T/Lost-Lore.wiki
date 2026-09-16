@@ -1,13 +1,13 @@
 # This is what you are allowed to do:
 
-### Use my addons/mods on your server
+## Use my addons/mods on your server
 You can use my addons and mods on **private or public Minecraft Java Edition servers** by asking for permission. Your server can be free, whitelisted, public, or commercial - as long as you provide proper credit.
 
 Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
 
 ---
 
-### Monetize your server
+## Monetize your server
 You are allowed to use my addons/mods on a **commercial or monetized server**. Your server can make money through things such as any forms of In-game/store purchases (ranks, cosmetics, crates, donations), paid server access etc.
 
 You do **not** need to share any of that revenue with me simply because your server uses one of my addons/mods. The important distinction is that you are monetizing **your server**, not selling my addon/mod itself.
