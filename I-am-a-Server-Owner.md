@@ -5,6 +5,10 @@ You can use my addons and mods on **private or public Minecraft Java Edition ser
 
 Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
 
+## Add my addons/mods to your servers modpack
+
+If your Server has a modpack this mod is included it,I suggest you check out the ["I am a Modpack Creator"](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Modpack-Creator) FAQ section. Same rules apply to server modpacks.
+
 ---
 
 ## Monetize your server
