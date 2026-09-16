@@ -1,2 +1,0 @@
-Welcome to the frequently asked questions section of all my licenses!
-If you read the original [License](https://github.com/Lvnatic-T/Lost-Lore?tab=License-1-ov-file) and still have questions or want a TLDR in easier language - this is the place for you!
