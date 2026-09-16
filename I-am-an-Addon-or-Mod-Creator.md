@@ -6,7 +6,8 @@ As long as your project is independently created and does **not** copy, contain,
 
 For example, you could create something that adds compatibility between my addon/mod and another project, adds new content that interacts with features from my addon/mod, changes recipes, stats, or other data through your own datapack/addon or anything that requires my addon/mod as a dependency.
 
-Your project should require users to download my addon/mod separately from its official page and **not** include or redistribute my addons/mods themselves.
+> [!IMPORTANT]
+> Your project should require users to download my addon/mod separately and **not** include or redistribute my addons/mods themselves.
 
 ---
 
@@ -14,7 +15,8 @@ Your project should require users to download my addon/mod separately from its o
 
 If you want to create and publicly release a fork, modified version, derivative addon, or other project directly based on one of my addons/mods, you need to ask me for permission. So if your addon edits any assets from my addons/mods such as Pokémon models/textures, item sprites or something similar **you need to get permissions first**
 
-If these permissions are granted, you must provide proper credit and follow any conditions attached to those permissions - if there are any. Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
+> [!IMPORTANT]
+> If these permissions are granted, you must provide proper credit and follow any conditions attached to those permissions - if there are any. Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
 
 
 # This is what you are NOT allowed to do:
