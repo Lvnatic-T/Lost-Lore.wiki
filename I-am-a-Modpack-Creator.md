@@ -7,7 +7,8 @@ You can only distribute the modpack on platforms where the addon/mod in question
 - If an addon/mod is **only available on Modrinth**, you may only include it in modpacks distributed through **Modrinth**.
 - If an addon/mod is officially available on **Modrinth and CurseForge**, you may include it in modpacks distributed through either or both platforms.
 
-Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
+> [!IMPORTANT]
+> Credits should be placed somewhere reasonable and easy to find, such as your modpack description, its Discord server or a credits page/file
 
 ---
 
