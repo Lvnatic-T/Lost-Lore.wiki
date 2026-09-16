@@ -35,7 +35,7 @@ You may not take models, textures, animations, artwork, sounds, or other assets 
 
 ---
 
-### Use or port it to Minecraft Bedrock Edition
+## Use or port it to Minecraft Bedrock Edition
 You may not use, port, convert, recreate, or otherwise use my addons/mods or their assets for **Minecraft Bedrock Edition**.
 
 This includes Bedrock servers, addons, resource packs, behavior packs, and similar Bedrock projects. **Anything** related to Bedrock is basically taboo.
