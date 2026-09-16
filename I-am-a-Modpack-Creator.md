@@ -21,7 +21,7 @@ This could be things such as fixing compatibility issues, balancing (changing/re
 
 # This is what you are NOT allowed to do:
 
-### Upload your modified copy as a fork
+## Upload your modified copy as a fork
 You may not take your modified version of my addon/mod and upload it as its own standalone fork, modified version, or replacement for the original project. If you want to publicly release a fork or derivative version of one of my projects, you need my explicit permission.
 
 ---
