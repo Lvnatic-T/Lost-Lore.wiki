@@ -1,6 +1,6 @@
 # This is what you are allowed to do:
 
-### Add my addons/mods to your modpack
+## Add my addons/mods to your modpack
 
 You can include my addons and mods in your modpack **without asking for permission**, as long as you provide proper credit.
 You can only distribute the modpack on platforms where the addon/mod in question is officially available. For example:
@@ -11,13 +11,11 @@ Credits should be placed somewhere reasonable and easy to find, such as your mod
 
 ---
 
-### Edit my addons/mods for your modpack
+## Edit my addons/mods for your modpack
 
 You can modify my addons/mods as needed for your modpack **without asking for permission**.
 
 This could be things such as fixing compatibility issues, balancing (changing/removing recipes, editing stats, removing individual Pokémon) or just for removing features you don't want in your modpack.
-
-
 
 
 # This is what you are NOT allowed to do:
@@ -27,10 +25,10 @@ You may not take your modified version of my addon/mod and upload it as its own 
 
 ---
 
-### Reupload the original addon/mod yourself
+## Reupload the original addon/mod yourself
 Including my addon/mod in your modpack does not give you permission to reupload it as a separate download, mirror, or replacement for its official download.
 
 ---
 
-### Extract and reuse assets
+## Extract and reuse assets
 You may not take models, textures, animations, artwork, sounds, or other assets from my addons/mods and reuse them independently in your modpack or another project without permission.
