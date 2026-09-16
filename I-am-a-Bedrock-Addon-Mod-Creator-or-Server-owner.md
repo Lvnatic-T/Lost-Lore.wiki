@@ -24,5 +24,7 @@ For Bedrock-related use, the answer is generally **no**.
 ## But I...
 No but, no if's and no exceptions.
 
-I am sorry but I make my addons/mods for the Cobblemon community and I had **very** bad experiences with multiple bedrock addon creators and server owners stealing my stuff, claiming it as their own and selling it to people on their p2w servers. I am sorry if you are only able to make bedrock addons but I encourage you to make your own addon that does something similar instead of building your project on my work. 
+I am sorry but I make my addons/mods for the Cobblemon community and I had **very** bad experiences with multiple bedrock addon creators and server owners stealing my stuff, claiming it as their own and selling it to people on their p2w servers. 
+
+I am sorry if you are only able to play on or make addons for bedrock but I encourage you to make your own addon/mod that does something similar instead of building your project on my work. 
 
