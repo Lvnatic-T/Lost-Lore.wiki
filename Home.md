@@ -1,4 +1,4 @@
-# Welcome to the frequently asked questions section for all my addons/mods!
+## Welcome to the frequently asked questions section for all my addons/mods!
 If you prefer to read the original License you can find it [here](https://github.com/Lvnatic-T/Lost-Lore?tab=License-1-ov-file) If you came here directly I suggest you read through the relevant FAQ section for a TLDR in easier language!
 
 1. [I am a Bedrock Mod Creator, Addon Creator or Server owner](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Bedrock-Mod-Creator,-Addon-Creator-or-Server-owner)
