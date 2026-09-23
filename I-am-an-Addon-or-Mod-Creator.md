@@ -29,11 +29,13 @@ You may not take one of my addons/mods, modify it, and publicly release that mod
 ## Extract and reuse assets
 You may not take models, textures, animations, artwork, sounds, or other assets from my addons/mods and reuse them independently in your project without permission.
 
-This also applies if you, edit the assets (like recolors, changing models etc.), convert it into another format or use it in a free or noncommercial project - For example
+This also applies if you edit the assets (like recolors, changing models etc.), convert it into another format or use it in a free or noncommercial project - For example
 - If your project adds another Pokémon/Item that works with my addons/mods - you do not need permissions.
-- If your project changes anything about my addons/mods (balancing, retextures etc.) or uses my assets - you need permissions.
+- If your project changes anything about my addons/mods like balancing - you do not need permissions.
+- If your project changes or uses my addons/mods' assets (item sprites, Pokémon textures/models) - you need my permission.
 
-So if you want to use one of my assets, ask first.
+> [!NOTE] 
+> So if you want to use one of my assets, ask first.
 
 ---
 
