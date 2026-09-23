@@ -50,7 +50,12 @@ Including my addon/mod on your server does not give you permission to reupload i
 ---
 
 ## Extract and reuse assets
-You may not take models, textures, animations, artwork, sounds, or other assets from my addons/mods and reuse them independently in your modpack or another project without permission.
+You may not take models, textures, animations, artwork, sounds, or other assets from my addons/mods and reuse them independently in your server or another project without permission.
+
+---
+
+## Create derivative assets like skins
+You may not edit models, textures, animations, artwork, sounds, or other assets from my addons/mods to create derivative content like skins for your server or another project without permission.
 
 ---
 
