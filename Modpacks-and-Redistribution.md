@@ -57,7 +57,7 @@ Modpack creators must also follow any applicable distribution-platform requireme
 ## Related pages
 
 - [[Private Use and Content Creation]] — private modpacks and sharing with friends
-- [[Addons Modifications and Assets]] — external datapacks, patches, models, and textures
+- [[Addons, Modifications and Assets]] — external datapacks, patches, models, and textures
 - [[Public Servers and Monetization]] — server authorization and monetization rules
 - [Lvnatic's General License](https://github.com/Lvnatic-T/Lost-Lore/blob/main/LICENSE.md) — complete legal text
 
