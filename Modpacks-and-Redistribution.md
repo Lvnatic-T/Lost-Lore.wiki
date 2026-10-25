@@ -28,7 +28,7 @@ In other words, bundling an edited original JAR or ZIP is **not** covered by the
 
 **Credits — §3, Attribution**
 
-A publicly distributed modpack must identify me, Lvnatic and each included Licensed Project, with an official project link where reasonably possible. An adequate automatic dependency or credits listing counts (such as modrinth listing it as "embedded" for example). Don't delete existing license, copyright, and contributor notices inside the addon/mod files (§3).
+A publicly distributed modpack must identify me, Lvnatic and each included Licensed Project, with an official project link where reasonably possible. Automatic platform attribution, such as a Modrinth dependency listing, is sufficient if it identifies the relevant project and provides an official link where reasonably possible (§3). Don't delete existing license, copyright, and contributor notices inside the addon/mod files (§3).
 
 ## Practical examples
 
@@ -50,7 +50,7 @@ A publicly distributed modpack must identify me, Lvnatic and each included Licen
 
 ## Public redistribution and required notices
 
-For authorized public modpacks, §3 requires visible credit to each project and Lvnatic. It does **not** require modpack creators to research and individually list every contributor; existing notices included with the original files must be preserved. Any authorized public distribution of a modified original file must also be clearly identified as modified (§3).
+For authorized public modpacks, §3 requires reasonably accessible credit to each project and Lvnatic. It does **not** require modpack creators to research and individually list every contributor; existing notices included with the original files must be preserved. Any authorized public distribution of a modified original file must also be clearly identified as modified (§3).
 
 Modpack creators must also follow any applicable distribution-platform requirements and third-party licenses (§§4 and 8).
 
