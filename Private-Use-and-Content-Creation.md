@@ -8,11 +8,15 @@ This page explains how Lvnatic's General License v1.3 applies to personal gamepl
 
 You may play, experiment, edit the original files, and share your changes within a limited group of specifically invited people. The important distinction is whether the files are **actually kept private**, not whether you use Discord, a private server, or another service.
 
+--- 
+
 **Private attribution — §3, Attribution**
 
 > Private use and Private Sharing require no separate attribution.
 
 You don't need to set up a credits page just to play with friends. If you share a copy of the addon, however, preserve the license, copyright, and contributor notices already included in that copy (§3).
+
+--- 
 
 **Videos and other media — §2, Permitted Use**
 
