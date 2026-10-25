@@ -43,7 +43,7 @@ I'd say that part is pretty self-explanatory. Just because something is _also_ a
 | Selling general ranks, generic spawn boosts, or independently made server cosmetics | ✅ Generally yes | These are general server benefits rather than sales of specific Licensed Project content (§7). |
 | Selling a specific Pokémon, form, item, or feature supplied by the addon | ❌ Not without separate permission | §7 prohibits selling addon-specific content or functionality. |
 | Selling a crate containing an addon Pokémon among the possible rewards | ❌ Not without separate permission | Paid randomized reward systems are covered by §7 even if the addon reward is not guaranteed. |
-| Selling crate keys while also giving away keys for free | ❌ Not without separate permission | A free alternative does not make the paid method permissible (§7). |
+| Selling keys to crates that can award addon-specific content, while also giving away those keys for free | ❌ Not without separate permission | A free alternative does not make the paid method permissible (§7). |
 | Selling premium currency that can be exchanged for an addon-specific reward | ❌ Not without separate permission | Purchased virtual currency is covered by §7. |
 | Offering a crate obtainable **only** through ordinary free gameplay | ✅ Yes | Exclusively free randomized rewards are not prohibited by this restriction (§7). |
 | Distributing your server's modpack with an edited original addon JAR | 🔒 Separate written authorization required | Publicly distributing Modified Copies requires permission even inside modpacks (§4). |
