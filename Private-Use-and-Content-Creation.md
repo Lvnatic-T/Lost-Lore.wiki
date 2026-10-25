@@ -43,7 +43,7 @@ This includes illustrative use of in-game visuals or sounds in tutorials, thumbn
 ## Related pages
 
 - [[Modpacks and Redistribution]] — public modpacks, mirrors, and distribution platforms
-- [[Addons Modifications and Assets]] — independently developed modifications and asset reuse
+- [[Addons, Modifications and Assets]] — independently developed modifications and asset reuse
 - [[Public Servers and Monetization]] — public server permission and paid gameplay
 - [Lvnatic's General License](https://github.com/Lvnatic-T/Lost-Lore/blob/main/LICENSE.md) — complete legal text
 
