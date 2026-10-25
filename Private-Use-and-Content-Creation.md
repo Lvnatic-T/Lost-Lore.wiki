@@ -36,6 +36,7 @@ This includes illustrative use of in-game visuals or sounds in tutorials, thumbn
 | Publishing and monetizing a gameplay video or review | ✅ Yes | Media use and monetization are expressly permitted under §2; credit is optional. |
 | Using a sprite from the addon to illustrate an item guide | ✅ Yes | Illustrative media use is allowed by §2 and excepted from the independent asset-reuse restriction in §6. |
 | Publishing the extracted sprites as a downloadable icon pack | ❌ Not without permission | That's independent redistribution of protected assets (§6), not illustrative media use. |
+| Privately converting an original model or other addon files for personal Bedrock use | ✅ Yes | Private modifications are permitted under §2, subject to applicable third-party rights. Public distribution of protected conversions still requires authorization (§§4–6). |
 
 > [!IMPORTANT]
 > A password, invitation link, or whitelist does **not automatically make something private**. If anyone can join or receive the files through a broadly accessible process, the public-distribution or public-server rules may apply (Definitions; §§4 and 7).
