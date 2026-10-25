@@ -8,7 +8,6 @@ If you prefer to read the original License you can find it [here](https://github
 2. [[Modpacks and Redistribution]] - public modpacks, mirrors, and distribution platforms
 3. [[Private Use and Content Creation]] - private modpacks and sharing with friends
 4. [[Public Servers and Monetization]] - server authorization and monetization rules
-5. [Lvnatic's General License](https://github.com/Lvnatic-T/Lost-Lore/blob/main/LICENSE.md) - complete legal text
 
 > [!TIP]
 > If there is something you _still_ didn't understand or have a usecase that is not listed in any of the sections ask for permission first.  
