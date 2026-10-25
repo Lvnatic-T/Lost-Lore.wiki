@@ -4,11 +4,11 @@ If you prefer to read the original License you can find it [here](https://github
 > [!IMPORTANT]
 > This FAQ features simplified explanations of the license. If anything in the FAQ conflicts with the actual license, the license takes precedence.
 
-1. [I am a Bedrock Mod Creator, Addon Creator or Server owner](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Bedrock-Mod-Creator,-Addon-Creator-or-Server-owner)
-2. [I am a Modpack Creator](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Modpack-Creator)
-3. [I am a private User or just want to play](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-private-User-or-just-want-to-play)
-4. [I am a Server Owner](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-a-Server-Owner)
-5. [I am an Addon or Mod Creator](https://github.com/Lvnatic-T/Lost-Lore/wiki/I-am-an-Addon-or-Mod-Creator)
+1. [[Addons, Modifications and Assets]] - external datapacks, patches, models, and textures
+2. [[Modpacks and Redistribution]] - public modpacks, mirrors, and distribution platforms
+3. [[Private Use and Content Creation]] - private modpacks and sharing with friends
+4. [[Public Servers and Monetization]] - server authorization and monetization rules
+5. [Lvnatic's General License](https://github.com/Lvnatic-T/Lost-Lore/blob/main/LICENSE.md) - complete legal text
 
 > [!TIP]
 > If there is something you _still_ didn't understand or have a usecase that is not listed in any of the sections ask for permission first.  
